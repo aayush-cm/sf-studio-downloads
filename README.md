@@ -8,6 +8,9 @@ It also edits other projects, with suggestions, error checks, go to definition a
 TypeScript, Python, Java and C/C++. Each language is set up with one button when you first open such a file
 (Java also needs JDK 21 or newer).
 
+Run a file or project with one button, and see its tests in a panel: Jest, Vitest, pytest, unittest, JUnit and
+CTest, with the tools your project already uses.
+
 This repository holds only the installers. **[Download the latest version](https://github.com/aayush-cm/sf-studio-downloads/releases/latest)**
 
 ## You need
