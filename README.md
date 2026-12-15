@@ -4,6 +4,10 @@ A desktop IDE for Salesforce on Windows and Linux. Edit Apex, Lightning and Visu
 Ctrl+S to save to your sandbox or developer org, use a real terminal, work with Git, and take
 changes to production through a guided check first.
 
+It also edits other projects, with suggestions, error checks, go to definition and rename for JavaScript,
+TypeScript, Python, Java and C/C++. Each language is set up with one button when you first open such a file
+(Java also needs JDK 21 or newer).
+
 This repository holds only the installers. **[Download the latest version](https://github.com/aayush-cm/sf-studio-downloads/releases/latest)**
 
 ## You need
