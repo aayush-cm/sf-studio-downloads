@@ -30,13 +30,32 @@ SF Studio checks for these when it starts and tells you what is missing.
 
 ## Install on Linux (x86_64)
 
-Ubuntu 22.04 or 24.04 are the targets. The Linux build is new and has had less testing than Windows.
+Use version **2.2.1 or newer**: older ones do not start on Linux Mint, Ubuntu 24.04 and many others.
+Needed: Ubuntu 22.04, Linux Mint 21, Debian 12 or a newer system.
 
-**.deb (recommended)**
+### Linux Mint, Ubuntu, Debian, Pop!_OS
 
 ```bash
 sudo apt install ./SF-Studio-<version>-amd64.deb
 ```
+
+Then start **SF Studio** from the menu. Use `apt`, not `dpkg -i`: apt also installs what the app needs.
+
+### Fedora, RHEL
+
+```bash
+sudo dnf install ./SF-Studio-<version>-x86_64.rpm
+```
+
+### openSUSE
+
+```bash
+sudo zypper install ./SF-Studio-<version>-x86_64.rpm
+```
+
+The package is not signed: zypper asks, answer "ignore".
+
+### Any other system
 
 **AppImage**
 
@@ -45,9 +64,24 @@ chmod +x SF-Studio-<version>-x86_64.AppImage
 ./SF-Studio-<version>-x86_64.AppImage
 ```
 
-- If it says `libfuse.so.2` is missing: `sudo apt install libfuse2` (Ubuntu 24.04: `libfuse2t64`).
-- If it stops with a message about the sandbox (Ubuntu 24.04), use the .deb. Do not start it with
-  `--no-sandbox`.
+**tar.gz**: unpack it and run `sf-studio` in the folder.
+
+```bash
+tar -xzf SF-Studio-<version>-x64.tar.gz
+./SF-Studio-<version>-x64/sf-studio
+```
+
+### Known fixes
+
+- **"Failed to load native module: pty.node"** or **"cannot open shared object file"**: you have an old version.
+  Install 2.2.1 or newer.
+- **The AppImage says it "blocks the sandbox"** (Ubuntu 24.04): use the .deb, or run the command the message
+  shows. Never start it with `--no-sandbox`.
+- **The AppImage does not mount** (a message about FUSE): `sudo apt install libfuse2`
+  (Ubuntu 24.04 and Mint 22: `libfuse2t64`), or start it with `APPIMAGE_EXTRACT_AND_RUN=1`.
+- **The tar.gz does not start** and mentions `chrome-sandbox`: in its folder run
+  `sudo chown root:root chrome-sandbox && sudo chmod 4755 chrome-sandbox`.
+- **Something is missing** (sf, Node.js, Git, a keyring): **Help > Check Setup** shows the command for your system.
 
 ## Debugging
 
