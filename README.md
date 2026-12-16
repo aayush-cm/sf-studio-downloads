@@ -49,6 +49,12 @@ chmod +x SF-Studio-<version>-x86_64.AppImage
 - If it stops with a message about the sandbox (Ubuntu 24.04), use the .deb. Do not start it with
   `--no-sandbox`.
 
+## Debugging
+
+Set a breakpoint beside a line number and press **F5**. It works for JavaScript and TypeScript (Node.js), Python,
+Java (JDK 21 or newer) and C/C++ (with `lldb-dap` or gdb 14 or newer). SF Studio asks before it downloads or installs
+anything.
+
 ## Your Salesforce logins
 
 SF Studio uses the logins of the Salesforce CLI, the same ones VS Code uses. It never asks for your
