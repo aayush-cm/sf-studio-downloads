@@ -31,7 +31,7 @@ SF Studio checks for these when it starts and tells you what is missing.
 ## Install on Linux (x86_64)
 
 Use version **2.2.1 or newer**: older ones do not start on Linux Mint, Ubuntu 24.04 and many others.
-Needed: Ubuntu 22.04, Linux Mint 21, Debian 12 or a newer system.
+Needed: Ubuntu 20.04, Linux Mint 20, Debian 11 or a newer system (GLIBC 2.31 or newer).
 
 ### Linux Mint, Ubuntu, Debian, Pop!_OS
 
