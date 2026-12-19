@@ -1,0 +1,35 @@
+name: Bug
+description: Something in SF Studio does not work as it should.
+title: 'Bug: '
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you did and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Version and system
+      description: Filled in for you by Help > Send feedback.
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        If Help > Send feedback saved **SF-Studio-diagnostics.zip** in your Downloads folder, drag it into the box below. It holds the version, the system, recent log lines with private values removed, and the picture if you added one. It never holds your code, tokens, org data or query results.
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Attach the diagnostics zip or a picture
+    validations:
+      required: false
